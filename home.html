@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}
+<section class="hero"><div class="eyebrow">PERSONAL DIGITAL CONTROL PLATFORM</div><h1>Build. Create.<br><span>Control.</span></h1><p>Portfolio bilan bog‘langan aloqa markazi. Xabaringiz yuborilgach, admin panelda saqlanadi.</p><a class="button" href="#contact">Bog‘lanish</a></section>
+<section id="contact" class="panel"><div class="eyebrow">CONTACT FORM</div><h2>Menga xabar yuboring</h2><form method="post" action="/contact">{{ form.hidden_tag() }}<label>{{ form.name.label }}{{ form.name(placeholder="Ismingiz") }}</label><label>{{ form.contact.label }}{{ form.contact(placeholder="@telegram yoki telefon") }}</label><label>{{ form.message.label }}{{ form.message(placeholder="Xabaringiz...", rows="5") }}</label><button class="button" type="submit">So‘rov yuborish</button></form></section>
+{% endblock %}
